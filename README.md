@@ -1,5 +1,8 @@
 <h1 align="center">visual-pass</h1>
 
+> [!IMPORTANT]
+> Moved to [joezhuo2/skills](https://github.com/joezhuo2/skills/tree/main/visual-pass). This repo is archived and gets no updates.
+
 <p align="center">
   <a href="https://www.npmjs.com/package/visual-pass"><img src="https://img.shields.io/npm/v/visual-pass?logo=npm&color=orange" alt="npm version"></a>
   <a href="https://www.npmjs.com/package/visual-pass"><img src="https://img.shields.io/npm/dt/visual-pass?logo=npm&color=blue" alt="npm downloads"></a>
